@@ -19,7 +19,7 @@ package model {
     
     abstract class HtmlElementAction
     
-    abstract class TestResult
+    abstract class ActionTestResult
     
     class BrowserActionTestResult
     
@@ -37,13 +37,13 @@ Sequence "1" --> "*" Action
 HtmlElementAction "1" --> "*" Locator
 BrowserAction "1" --> "*" BrowserActionTestResult
 HtmlElementAction "1" --> "*" HtmlElementActionTestResult
-TestResult "1" --> "1" Browser
+ActionTestResult "1" --> "1" Browser
 Locator "1" --> "*" LocatorTestResult
 
 Action <|-- HtmlElementAction
 Action <|-- BrowserAction
-TestResult <|-- BrowserActionTestResult
-TestResult <|-- HtmlElementActionTestResult
+ActionTestResult <|-- BrowserActionTestResult
+ActionTestResult <|-- HtmlElementActionTestResult
 
 @enduml
 ```
