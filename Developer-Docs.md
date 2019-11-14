@@ -42,8 +42,8 @@ Locator "1" --> "*" LocatorTestResult
 
 Action <|-- HtmlElementAction
 Action <|-- BrowserAction
-BrowserActionTestResult <|-- TestResult
-HtmlElementActionTestResult <|-- TestResult
+TestResult <|-- BrowserActionTestResult
+TestResult <|-- HtmlElementActionTestResult
 
 @enduml
 ```
